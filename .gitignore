@@ -11,3 +11,11 @@ build/
 venv/
 *.bak
 *.tmp
+
+# Build, test, cache, and environment artifacts
+.hypothesis/
+target/
+rust/target/
+.coverage
+*.so
+.env
