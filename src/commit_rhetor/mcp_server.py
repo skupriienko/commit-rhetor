@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for hyle-historia-commit-rhetor."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for commit-rhetor."""
 
 from __future__ import annotations
 
@@ -17,8 +17,8 @@ from .engine import (
 from .license_guard import check_license_status
 
 MCP_PROTOCOL_VERSION = "2026-07-28"
-SERVER_NAME = "hyle-historia-commit-rhetor-mcp"
-SERVER_VERSION = "0.1.0"
+SERVER_NAME = "commit-rhetor-mcp"
+SERVER_VERSION = "0.1.1"
 MAX_PAYLOAD_BYTES = 4 * 1024 * 1024  # 4 MiB payload guard
 
 TOOLS: list[dict[str, Any]] = [

@@ -1,4 +1,4 @@
-"""hyle-historia-commit-rhetor public API."""
+"""commit-rhetor public API."""
 
 from __future__ import annotations
 
@@ -38,3 +38,5 @@ __all__ = [
     "solve_ci_gate_order",
     "synthesize_historia_changelog",
 ]
+
+__version__ = "0.1.1"

@@ -1,4 +1,4 @@
-"""CLI entrypoint for hyle-historia-commit-rhetor."""
+"""CLI entrypoint for commit-rhetor."""
 
 from __future__ import annotations
 
@@ -22,9 +22,9 @@ def _read_text_or_stdin(path_arg: str) -> str:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """Build argument parser for hyle-historia-commit-rhetor CLI."""
+    """Build argument parser for commit-rhetor CLI."""
     parser = argparse.ArgumentParser(
-        prog="hyle-historia-commit-rhetor",
+        prog="commit-rhetor",
         description=(
             "Hyle AST boilerplate linter, Historia causal changelog synthesizer, "
             "Logos-Pathos-Ethos triad linter, and fail-fast CI gate solver."

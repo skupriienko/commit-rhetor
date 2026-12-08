@@ -1,4 +1,4 @@
-"""Unit tests for hyle-historia-commit-rhetor core engines."""
+"""Unit tests for commit-rhetor core engines."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from hyle_historia_commit_rhetor import (
+from commit_rhetor import (
     CiStage,
     analyze_hyle_source,
     audit_hyle_ast,

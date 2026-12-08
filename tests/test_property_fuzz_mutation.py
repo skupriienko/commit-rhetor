@@ -1,10 +1,10 @@
-"""Property, mutation, and fuzz tests for hyle-historia-commit-rhetor."""
+"""Property, mutation, and fuzz tests for commit-rhetor."""
 
 from __future__ import annotations
 
 import random
 
-from hyle_historia_commit_rhetor import (
+from commit_rhetor import (
     CiStage,
     analyze_hyle_source,
     lint_rhetor_triad,

@@ -1,4 +1,4 @@
-"""Typed data models for hyle-historia-commit-rhetor."""
+"""Typed data models for commit-rhetor."""
 
 from __future__ import annotations
 

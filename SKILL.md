@@ -1,9 +1,9 @@
 ---
-name: hyle-historia-commit-rhetor
+name: commit-rhetor
 description: OSS Apache-2.0 Hyle AST boilerplate-to-essence linter, Historia causal changelog synthesizer, Logos-Pathos-Ethos commit/ADR triad linter, and fail-fast CI gate cost solver.
 ---
 
-# hyle-historia-commit-rhetor
+# commit-rhetor
 
 Zero-dependency Python CLI and MCP (`2026-07-28`) toolkit for structural code essence, causal diff narratives, rhetorical rationale completeness, and optimal fail-fast CI ordering.
 
@@ -11,19 +11,19 @@ Zero-dependency Python CLI and MCP (`2026-07-28`) toolkit for structural code es
 
 ```bash
 # Lint AST boilerplate-to-essence (Hyle vs Form) ratio
-hyle-historia-commit-rhetor hyle src/ --max-ratio 0.60
+commit-rhetor hyle src/ --max-ratio 0.60
 
 # Synthesize causal architectural narrative changelog from unified diff
-hyle-historia-commit-rhetor historia changes.diff --format markdown
+commit-rhetor historia changes.diff --format markdown
 
 # Lint commit/ADR for Logos-Pathos-Ethos triad completeness
-hyle-historia-commit-rhetor rhetor commit_msg.txt --min-triad 0.60
+commit-rhetor rhetor commit_msg.txt --min-triad 0.60
 
 # Solve fail-fast CI stage order and optionally emit filter_ci_gate.sh
-hyle-historia-commit-rhetor ci-gate stages.json --emit-script
+commit-rhetor ci-gate stages.json --emit-script
 
 # Start MCP stdio JSON-RPC 2.0 server (protocol 2026-07-28)
-hyle-historia-commit-rhetor-mcp
+commit-rhetor-mcp
 ```
 
 ## Consolidated Capabilities

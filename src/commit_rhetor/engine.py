@@ -1,4 +1,4 @@
-"""Core analysis and synthesis engines for hyle-historia-commit-rhetor."""
+"""Core analysis and synthesis engines for commit-rhetor."""
 
 from __future__ import annotations
 

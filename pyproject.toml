@@ -2,18 +2,18 @@
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/hyle-historia-commit-rhetor"
+Repository = "https://github.com/skupriienko/commit-rhetor"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/hyle-historia-commit-rhetor/issues"
+Issues = "https://github.com/skupriienko/commit-rhetor/issues"
 
 [build-system]
 requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hyle-historia-commit-rhetor"
-version = "0.1.0"
-description = "OSS Apache-2.0 Hyle AST Boilerplate-to-Essence Linter, Historia Causal Changelog Synthesizer, Logos-Pathos-Ethos Commit/ADR Rhetor Linter, and Fail-Fast CI Gate Cost Solver."
+name = "commit-rhetor"
+version = "0.1.1"
+description = "Stop shipping vague commit messages, bloated boilerplate, and slow CI stage orders: Hyle AST essence linter, Historia causal changelog synthesizer, Rhetor triad linter, and Smith's-rule CI gate solver."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
@@ -31,8 +31,8 @@ classifiers = [
 ]
 
 [project.scripts]
-hyle-historia-commit-rhetor = "hyle_historia_commit_rhetor.cli:main"
-hyle-historia-commit-rhetor-mcp = "hyle_historia_commit_rhetor.mcp_server:main"
+commit-rhetor = "commit_rhetor.cli:main"
+commit-rhetor-mcp = "commit_rhetor.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
