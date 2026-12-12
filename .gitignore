@@ -19,3 +19,7 @@ rust/target/
 .coverage
 *.so
 .env
+
+.mutmut-cache
+mutants/
+htmlcov/

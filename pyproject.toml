@@ -7,12 +7,12 @@ Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
 Issues = "https://github.com/skupriienko/commit-rhetor/issues"
 
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "commit-rhetor"
-version = "0.1.1"
+version = "0.1.2"
 description = "Stop shipping vague commit messages, bloated boilerplate, and slow CI stage orders: Hyle AST essence linter, Historia causal changelog synthesizer, Rhetor triad linter, and Smith's-rule CI gate solver."
 readme = "README.md"
 license = "Apache-2.0"
@@ -54,3 +54,6 @@ strict = true
 python_version = "3.11"
 warn_return_any = true
 warn_unused_configs = true
+
+[tool.setuptools.package-data]
+commit_rhetor = ["py.typed"]
