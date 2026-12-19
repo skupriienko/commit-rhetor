@@ -61,8 +61,8 @@ def test_mutation_removing_ethos_fails_rhetor_gate() -> None:
 
 def test_mutation_adding_ceremony_increases_hyle_ratio() -> None:
     base = "def calc(x: int) -> int:\n    return (x * 3 + 7) if x > 0 else 0\n"
-    mutated = base + "\n" + "\n".join(
-        f"def stub_{i}():\n    pass\n    return None\n" for i in range(6)
+    mutated = (
+        base + "\n" + "\n".join(f"def stub_{i}():\n    pass\n    return None\n" for i in range(6))
     )
     assert analyze_hyle_source(mutated).hyle_ratio > analyze_hyle_source(base).hyle_ratio
 

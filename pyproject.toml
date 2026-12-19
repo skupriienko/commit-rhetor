@@ -19,7 +19,7 @@ license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = []
 authors = [
-    { name = "TOKQOR Systems" }
+    { name = "Serhii Kupriienko" }
 ]
 keywords = ["ast", "changelog", "commit-linter", "rhetoric", "ci-gate", "mcp"]
 classifiers = [

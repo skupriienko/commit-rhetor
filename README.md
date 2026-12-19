@@ -30,12 +30,18 @@ python examples/quickstart.py
 ```python
 from commit_rhetor import analyze_hyle_source, lint_rhetor_triad, solve_ci_gate_order
 
-hyle = analyze_hyle_source("def add(a: int, b: int) -> int:\n    return a + b\n", file_path="math_ops.py")
-rhetor = lint_rhetor_triad("Fix auth bypass because empty tokens skipped checks; verified by tests.")
-ci_plan = solve_ci_gate_order([
-    {"name": "ruff", "command": "ruff check .", "cost_seconds": 2.0, "fail_probability": 0.25},
-    {"name": "pytest", "command": "pytest -q", "cost_seconds": 12.0, "fail_probability": 0.15},
-])
+hyle = analyze_hyle_source(
+    "def add(a: int, b: int) -> int:\n    return a + b\n", file_path="math_ops.py"
+)
+rhetor = lint_rhetor_triad(
+    "Fix auth bypass because empty tokens skipped checks; verified by tests."
+)
+ci_plan = solve_ci_gate_order(
+    [
+        {"name": "ruff", "command": "ruff check .", "cost_seconds": 2.0, "fail_probability": 0.25},
+        {"name": "pytest", "command": "pytest -q", "cost_seconds": 12.0, "fail_probability": 0.15},
+    ]
+)
 ```
 
 ## CLI & MCP Usage

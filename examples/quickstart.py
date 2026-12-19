@@ -1,4 +1,5 @@
-"""Quickstart example for commit-rhetor: Hyle AST, Historia changelog, Rhetor triad, and CI gate order."""
+"""Quickstart example for commit-rhetor: Hyle AST, Historia changelog, Rhetor triad, and CI gate order."""  # noqa: E501
+
 from __future__ import annotations
 
 import json
@@ -26,25 +27,42 @@ def main() -> None:
     )
     historia = synthesize_historia_changelog(diff)
     rhetor = lint_rhetor_triad(
-        "Fix token validation because empty bearer headers bypassed auth, affecting all API routes; verified with unit tests."
+        "Fix token validation because empty bearer headers bypassed auth, affecting all API routes; verified with unit tests."  # noqa: E501
     )
-    ci_plan = solve_ci_gate_order([
-        {"name": "ruff", "command": "ruff check .", "cost_seconds": 2.0, "fail_probability": 0.25},
-        {"name": "pytest", "command": "pytest -q", "cost_seconds": 12.0, "fail_probability": 0.15},
-        {"name": "mypy", "command": "mypy src", "cost_seconds": 6.0, "fail_probability": 0.20},
-    ])
+    ci_plan = solve_ci_gate_order(
+        [
+            {
+                "name": "ruff",
+                "command": "ruff check .",
+                "cost_seconds": 2.0,
+                "fail_probability": 0.25,
+            },
+            {
+                "name": "pytest",
+                "command": "pytest -q",
+                "cost_seconds": 12.0,
+                "fail_probability": 0.15,
+            },
+            {"name": "mypy", "command": "mypy src", "cost_seconds": 6.0, "fail_probability": 0.20},
+        ]
+    )
 
-    assert hyle.file_path == "math_ops.py"
-    assert len(historia.causal_arcs) >= 1
-    assert rhetor.triad_score >= 0.0
-    assert len(ci_plan.ordered_stages) == 3
+    assert hyle.file_path == "math_ops.py"  # noqa: S101
+    assert len(historia.causal_arcs) >= 1  # noqa: S101
+    assert rhetor.triad_score >= 0.0  # noqa: S101
+    assert len(ci_plan.ordered_stages) == 3  # noqa: S101
 
-    print(json.dumps({
-        "hyle_ratio": hyle.hyle_ratio,
-        "historia_arcs": len(historia.causal_arcs),
-        "rhetor_score": rhetor.triad_score,
-        "ci_order": [s.name for s in ci_plan.ordered_stages],
-    }, indent=2))
+    print(
+        json.dumps(
+            {
+                "hyle_ratio": hyle.hyle_ratio,
+                "historia_arcs": len(historia.causal_arcs),
+                "rhetor_score": rhetor.triad_score,
+                "ci_order": [s.name for s in ci_plan.ordered_stages],
+            },
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":

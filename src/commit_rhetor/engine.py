@@ -621,9 +621,7 @@ def _render_filter_ci_gate_script(stages: list[CiStage]) -> str:
     for stage in stages:
         parts = shlex.split(stage.command)
         quoted = " ".join(shlex.quote(p) for p in parts) if parts else shlex.quote(stage.command)
-        lines.append(
-            f"# p_fail={stage.fail_probability:.2f} cost={stage.cost_seconds:.2f}s"
-        )
+        lines.append(f"# p_fail={stage.fail_probability:.2f} cost={stage.cost_seconds:.2f}s")
         lines.append(f"run_stage {shlex.quote(stage.name)} {quoted}")
     return "\n".join(lines) + "\n"
 
