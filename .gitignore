@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.bak
+*.tmp
+
+# Build, test, cache, and environment artifacts
+.hypothesis/
+target/
+rust/target/
+.coverage
+*.so
+.env
+
+.mutmut-cache
+mutants/
+htmlcov/
